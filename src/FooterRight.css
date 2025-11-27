@@ -1,0 +1,79 @@
+.footer-right {
+  position: absolute;
+  right: 12px;
+  bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+}
+.sidebar-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+.sidebar-icon svg {
+  width: 32px;
+  height: 32px;
+}
+.sidebar-icon p {
+  margin-top: 2px;
+}
+.sidebar-avatar {
+  position: relative;
+}
+.footer-right-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+.footer-right-follow {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fe2c55;
+  border-radius: 999px;
+  padding: 2px 6px;
+  font-size: 10px;
+}
+.share-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+.share-box {
+  background: #111;
+  padding: 16px;
+  border-radius: 12px;
+  width: 260px;
+  position: relative;
+}
+.share-box h4 {
+  margin-bottom: 10px;
+}
+.share-box ul {
+  list-style: none;
+}
+.share-box li {
+  padding: 4px 0;
+}
+.share-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}

@@ -1,0 +1,44 @@
+.top-navbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.top-left,
+.top-right {
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-center {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+}
+
+.top-center span {
+  font-weight: 700;
+}
+
+.top-right input {
+  background: #111;
+  border-radius: 999px;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 12px;
+  margin-right: 6px;
+  width: 120px;
+}
+
+.search-icon {
+  cursor: pointer;
+}
